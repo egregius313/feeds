@@ -9,33 +9,310 @@ personally enjoy.
 #+END_ABSTRACT
 
 * Blogs                                                              :elfeed:
+  :PROPERTIES:
+  :ID:       18E5DD35-E4C8-4C35-B93D-6D8E2E88845D
+  :END:
 ** entry-title: \(linux\|linus\|ubuntu\|kde\|gnome\)                  :linux:
+   :PROPERTIES:
+   :ID:       4FA7490C-593A-4D29-A99B-83A80D53DF15
+   :END:
 ** Software Development
-*** https://nullprogram.com/feeds                                  :mustread:
+   :PROPERTIES:
+   :ID:       68A1740E-435A-453A-8A05-422C3B633B62
+   :END:
+*** https://nullprogram.com/feed                                   :mustread:
+:PROPERTIES:
+:ID:       7A05C150-EC6C-482E-9EC0-E9FA53945867
+:END:
 *** https://blog.mozilla.org/feed
+:PROPERTIES:
+:ID:       A6B583F5-61EF-4B96-9D08-B6FC9B07C98D
+:END:
 *** Emacs                                                             :emacs:
-**** https://www.reddit.com/r/emacs/top/.rss
-	 The top posts of r/emacs
+:PROPERTIES:
+:ID:       366F7088-2132-4A42-BDC3-97B343976C16
+:BRAIN_PARENTS: Emacs
+:END:
+**** [[https://www.reddit.com/r/emacs/top/.rss][Emacs Subreddit]] :reddit:
+:PROPERTIES:
+:ID:       6A889C42-0051-47A9-9494-39AD40A0B69E
+:END:
+The top posts of r/emacs
 **** https://planet.emacslife.com/atom.xml
+:PROPERTIES:
+:ID:       E230AAEF-8A79-450C-A9E4-07FF8EA0EB16
+:END:
 **** http://howardism.org/index.xml
+:PROPERTIES:
+:ID:       72B85F28-63BD-4093-8390-F4B0BF7C3DBF
+:END:
+**** [[https://christiantietze.de/feed.atom][Christian Tietze]]
+:PROPERTIES:
+:ID:       435460e6-f45c-464f-906a-ce0a478793dc
+:END:
 *** Linux
+:PROPERTIES:
+:ID:       A9D318F3-AEB3-476A-96AC-566D6CF02E1C
+:END:
 **** https://www.phoronix.com/rss.php
+:PROPERTIES:
+:ID:       EED21690-5E99-4E03-966B-0A46558E4CE2
+:END:
+*** Rust :rust:
+**** [[https://fasterthanli.me/index.xml][Faster Than Lime]]
+:PROPERTIES:
+:ID:       c20bde21-42ff-4a9a-8d3c-6689196a6be0
+:END:
+**** [[https://blog.rust-lang.org/feed.xml][Rust Blog]]
+:PROPERTIES:
+:ID:       b3b7f10b-a20c-4f41-ac80-6b1b01e43478
+:END:
+***** entry-title: Announcing Rust :rust_release:
+**** [[https://blog.rust-lang.org/inside-rust/feed.xml][Inside Rust]]
+:PROPERTIES:
+:ID:       1a9a8fd3-e076-4c8a-986d-6aca79a2c479
+:END:
+*** C :c:
+**** https://thephd.dev/feed.xml
+:PROPERTIES:
+:ID:       382844ba-6fcb-41aa-9280-a76f938ec0a2
+:END:
+
 ** Security                                                           :cysec:
+   :PROPERTIES:
+   :ID:       0C766949-3C54-4512-AE51-5F6232254EA2
+   :END:
 *** http://blog.cryptographyengineering.com/feeds/posts/default    :mustread:
-*** https://krebsonsecurity.com/feed
+	:PROPERTIES:
+	:ID:       B1CABD40-9424-4C09-AB41-26AAC31E1FCB
+	:END:
+*** [[https://krebsonsecurity.com/feed][Krebs on Security]]
+	:PROPERTIES:
+	:ID:       1E22768F-39A2-44F1-9DC4-3668B4799B9A
+	:END:
 *** https://liveoverflow.com/rss                                   :mustread:
+	:PROPERTIES:
+	:ID:       F80F8F0A-5FA9-4B11-92B5-32FD3AC4A9AA
+	:END:
 *** https://blog.trailofbits.com/feed
+	:PROPERTIES:
+	:ID:       75D9CC90-A915-44D8-9AAA-76B5097AE005
+	:END:
 *** http://blog.mozilla.com/security/feed/
+:PROPERTIES:
+:ID:       F50F66C3-D7F1-4A8A-A828-1200ACB96F57
+:END:
+*** https://rss.beehiiv.com/feeds/lSfumbrEGk.xml
+:PROPERTIES:
+:ID:       cd43dec0-76c4-4336-a5c2-574ea1e2479a
+:END:
 ** Linguistics                                                     :language:
-*** http://specgram.com/rss.xml
+   :PROPERTIES:
+   :ID:       4C6E7EDB-DEC4-4D71-AE54-2D6D4A70F33E
+   :END:
+*** [[http://specgram.com/rss.xml][Speculative Grammarian]]
+	:PROPERTIES:
+	:ID:       C7EB208F-2A06-4B5C-9E6F-EAB592AA1405
+	:END:
 	[[http://specgram.com/about.html][Speculative Grammarian]] is the premier scholarly journal featuring
 	research in the neglected field of satirical linguistics.
+**** [[https://specgram.com/podcast.xml][SpecGram Podcast]] :podcast:
+
 ** Comics                                                            :comics:
+   :PROPERTIES:
+   :ID:       909505F7-BB85-4BD2-8F9D-934700633A81
+   :END:
 *** [[https://www.xkcd.com/rss.xml][xkcd]]                                                           :mustread:
+	:PROPERTIES:
+	:ID:       667CFD97-D099-4D34-ABF3-722FBC9D581F
+	:END:
 	A webcomic of romance, sarcasm, math, and language.
 ** Cooking                                                          :cooking:
+   :PROPERTIES:
+   :ID:       97CCBBF7-9554-4A06-B95A-A3CD96061780
+   :END:
 ** Philosophy
+   :PROPERTIES:
+   :ID:       8F06476A-F868-4ED5-AB9B-0A7AFDDCC84A
+   :END:
 *** Stoicism
+	:PROPERTIES:
+	:ID:       03EE16E2-D98E-4BAA-9639-62161A9DF689
+	:END:
 ** http://feeds.feedburner.com/InformationIsBeautiful
-** https://windowsontheory.org/
+   :PROPERTIES:
+   :ID:       C31D750E-DE80-48EA-A64D-42607A415D68
+   :END:
+** [[https://windowsontheory.org/feed]]
+   :PROPERTIES:
+   :ID:       9DB042B5-5803-4648-8F1F-D0352A78E7FA
+   :END:
+** [[https://www.netmeister.org/blog/rss.xml][Netmeister]] :sysadmin:
+** [[https://lukesmith.xyz/rss.xml][Luke Smith Blog]]
+** [[https://www.toughpigs.com/feed/][ToughPigs]] :muppet:toughpigs:
+** Substacks :substack:blog:
+*** [[https://theologiaviatorum.substack.com/feed][Theologia Viatorum]] :christianity:
+*** [[https://davidbentleyhart.substack.com/feed][David Bentley Hart]] :christianity:
+*** [[https://cathyreisenwitz.substack.com/feed][Cathy Reisenwitz]]
+*** [[https://peteenns.substack.com/feed][Pete Enns]] :christianity:
+*** [[https://detestableenormities.substack.com/feed][Arlie Coles]]
+*** [[https://kristindumez.substack.com/feed][Kristin Du Mez]]
+*** https://laurarbnsn.substack.com/feed
+*** [[https://cognitivewonderland.substack.com/feed][Cognitive Wonderland]] :neuroscience:
+*** [[https://www.autisticculturepodcast.com/feed][Autistic Culture]] :autism:
+*** [[https://benjaminrcremer.substack.com/feed][Benjamin Cremer]] :christianity:
+* Videos                                                             :elfeed:
+  :PROPERTIES:
+  :ID:       7A09B115-2E3E-433A-9E13-9938373CCCB9
+  :END:
+** Youtube Channels                                                 :youtube:
+   :PROPERTIES:
+   :ID:       5F7CAED5-4F5C-43E2-BC1A-5DCA76B40FE8
+   :END:
+*** Cooking                                                         :cooking:
+	:PROPERTIES:
+	:ID:       0C95B5E7-5C42-4674-971D-3C73461DFD0A
+	:END:
+**** [[https://www.youtube.com/feeds/videos.xml?channel_id=UC9_p50tH3WmMslWRWKnM7dQ][Adam Ragusea]]
+:PROPERTIES:
+:ID:       10740A20-C170-48F7-989B-BCBA7D5FAEF6
+:BRAIN_CHILDREN: F0EE7484-5A0A-4933-893F-757F11E93C9D
+:END:
+**** [[https://www.youtube.com/feeds/videos.xml?channel_id=UCJHA_jMfCvEnv-3kRjTCQXw][Binging with Babish]]
+:PROPERTIES:
+:ID:       09B4AB28-91BF-410C-925F-05680262DA90
+:END:
+**** [[https://www.youtube.com/feeds/videos.xml?channel_id=UC54SLBnD5k5U3Q6N__UjbAw][Chinese Cooking Demystified]]
+:PROPERTIES:
+:ID:       4DD283A2-24BF-43A0-A082-8F08A863C5F2
+:END:
 
+A Western expat and his Chinese wife who teach the rest of the world about
+Chinese cooking.
+
+**** [[https://www.youtube.com/feeds/videos.xml?channel_id=UCRIZtPl9nb9RiXc9btSTQNw][Food Wishes]]
+:PROPERTIES:
+:ID:       1B43D963-B3D7-4168-B6A0-3990B41349D8
+:END:
+**** [[https://www.youtube.com/feeds/videos.xml?channel_id=UCekQr9znsk2vWxBo3YiLq2w][You Suck at Cooking]]                                           :mustread:
+:PROPERTIES:
+:ID:       1DE214F3-5CA0-4C60-9398-AF002EC32769
+:END:
+
+A fun, light-hearted and often ridiculous series of cooking. In the words of the
+show's host:
+
+#+BEGIN_QUOTE
+No bullshit. Just cooking. (Except for all the bullshit)
+#+END_QUOTE
+**** [[https://www.youtube.com/feeds/videos.xml?channel_id=UCaUR4ViaAVLLzKQ2ex6u1Sg][Happy Wok]]
+**** [[https://www.youtube.com/feeds/videos.xml?channel_id=UCqqJQ_cXSat0KIAVfIfKkVA][J. Kenji López-Alt]]
+*** Finances :finance:
+**** [[https://www.youtube.com/feeds/videos.xml?channel_id=UCbta0n8i6Rljh0obO7HzG9A][The Joseph Carlson Show]] :mustread:
+**** [[https://www.youtube.com/feeds/videos.xml?channel_id=UCfCT7SSFEWyG4th9ZmaGYqQ][Joseph Carlson After Hours]] :mustread:
+
+*** Linguistics                                                    :language:
+:PROPERTIES:
+:ID:       2483F3B8-C06A-4623-8FAD-5440C499102F
+:END:
+**** [[https://www.youtube.com/feeds/videos.xml?channel_id=UCMk_WSPy3EE16aK5HLzCJzw][NativLang]]
+:PROPERTIES:
+:ID:       C47899E4-0682-48BA-8A87-2B4A26ED6120
+:END:
+**** Conlanging                                                     :conlang:
+:PROPERTIES:
+:ID:       D2FD9283-34AB-427E-8A45-8BCC2A8C5601
+:END:
+***** [[https://www.youtube.com/feeds/videos.xml?channel_id=UCMjTcpv56G_W0FRIdPHBn4A][Bibilaridion]]
+:PROPERTIES:
+:ID:       F3709579-BD68-4D48-AFD5-9F787EE6A981
+:END:
+***** [[https://www.youtube.com/feeds/videos.xml?channel_id=UCJOh5FKisc0hUlEeWFBlD-w][Conlang Critic]]                                               :mustread:
+:PROPERTIES:
+:ID:       EBAEB5F5-817D-4C56-9B2C-C1A2E394BF5F
+:END:
+***** [[https://www.youtube.com/feeds/videos.xml?channel_id=UCgJSf-fmdfUsSlcr7A92-aA][David Peterson]]
+:PROPERTIES:
+:ID:       FF5A721A-6128-4235-ACDB-B6E679B161F0
+:END:
+*** Mathematics
+:PROPERTIES:
+:ID:       53084DEC-22B1-4E15-8CC2-749B471D429E
+:END:
+**** [[https://www.youtube.com/feeds/videos.xml?channel_id=UCoxcjq-8xIDTYp3uz647V5A][Numberphile]]
+:PROPERTIES:
+:ID:       8D064D93-1012-454F-AF3F-AF1D58699C82
+:END:
+*** Philosophy
+:PROPERTIES:
+:ID:       8812EC68-5739-402D-8BFE-797CA8EF2D71
+:END:
+**** Stoicism
+:PROPERTIES:
+:ID:       FDD61BDD-08B1-4888-B8E0-2C3E8ACD063B
+:END:
+*** Religion                                                       :religion:
+:PROPERTIES:
+:ID:       DC2F2812-4BF7-4B80-B7D2-EEE06CC98658
+:END:
+**** [[https://youtube.com/feeds/videos.xml?channel_id=UCVfwlh9XpX2Y_tQfjeln9QA][The Bible Project]]                                             :mustread:
+:PROPERTIES:
+:ID:       69D1D21C-6EF4-4226-8122-69986B9B744D
+:END:
+**** [[https://www.youtube.com/feeds/videos.xml?channel_id=UCct9aR7HC79Cv2g-9oDOTLw][Religion For Breakfast]] :mustread:
+:PROPERTIES:
+:ID:       7885ce89-cd13-4287-9621-ec617a49413f
+:END:
+*** [[https://www.youtube.com/feeds/videos.xml?channel_id=UCVo63lbKHjC04KqYhwSZ_Pg][Defunctland]]
+:PROPERTIES:
+:ID:       1BBEAB77-7692-4DC2-B112-718A872E14E5
+:END:
+*** [[https://www.youtube.com/feeds/videos.xml?channel_id=UCr_Q-bPpcw5fJ-Oow1BW1NQ][Kraut]]
+*** [[https://www.youtube.com/feeds/videos.xml?channel_id=UCC-UOdK8-mIjxBQm_ot1T-Q][Cracking the Cryptic]] :sudoku:
+**** entry-title: Wordle :wordle:
+*** [[https://www.youtube.com/feeds/videos.xml?channel_id=UCRXnOs1rjfLMYrtZ-0n29NA][FreedomToons]]
+*** [[https://www.youtube.com/feeds/videos.xml?channel_id=UC8XKyvQ5Ne_bvYbgv8LaIeg][Captain Sinbad]]
+*** [[https://www.youtube.com/feeds/videos.xml?channel_id=UClcE-kVhqyiHCcjYwcpfj9w][LiveOverflow]] :cysec:
+*** [[https://lukesmith.xyz/youtube.xml][Luke Smith YouTube]] :youtube:
+*** [[https://www.youtube.com/feeds/videos.xml?channel_id=UCs4fQRyl1TJvoeOdekW6lYA][fasterthanlime]] :rust:
+*** [[https://www.youtube.com/feeds/videos.xml?channel_id=UCSp-OaMpsO8K0KkOqyBl7_w][Let's Get Rusty]] :rust:
+*** [[https://www.youtube.com/feeds/videos.xml?channel_id=UCy0tKL1T7wFoYcxCe0xjN6Q][Technology Connections]] :technology:
+*** [[https://www.youtube.com/feeds/videos.xml?channel_id=UC2x9Nxho1MP4RtFu1WWzRfA][The Unlucky Tug]] :thomas:fun:
+*** [[https://www.youtube.com/feeds/videos.xml?channel_id=UC2C_jShtL725hvbm1arSV9w][CGP Grey]]
+*** [[https://www.youtube.com/feeds/videos.xml?channel_id=UCpsNkB1QPzk1BM_evWbVibw][ToonrificTariq]] :cartoons:fun:
+*** [[https://www.youtube.com/feeds/videos.xml?channel_id=UCwuyodzTl_KdEKNuJmeo99A][EmacsConf and Emacs Hangouts]] :emacs:
+* [[https://lobste.rs][Lobsters]] :elfeed:lobsters:
+** [[https://lobste.rs/t/formalmethods.rss][Formal Methods]] :formalmethods:
+** [[https://lobste.rs/t/plt.rss][Programming Language Theory]] :plt:
+** [[https://lobste.rs/t/reversing.rss][Reverse Engineering]] :reveng:
+* Podcasts :elfeed:podcast:
+** Jupiter Broadcasting :jupiter:
+*** [[https://jupitersignal.memberfulcontent.com/rss/7395?auth=cY9Aji2F5JcE1XAs2xGT4aEv][Linux Unplugged Bootleg]] :linux:bootleg:
+*** [[https://feeds.fireside.fm/linuxunplugged/rss][Linux Unplugged]] :linux:mustread:
+*** [[https://feeds.fireside.fm/linuxheadlines/rss][Linux Headlines]] :linux:
+*** [[https://feeds.fireside.fm/selfhosted/rss][Self Hosted]] :selfhosting:mustread:
+*** [[https://feeds.fireside.fm/linuxactionnews/rss][Linux Action News]] :linux:mustread:
+*** [[https://feeds.fireside.fm/coder/rss][Coder Radio]] :software:
+** Joe Resington's Podcasts
+*** [[https://latenightlinux.com/feed/mp3][Late Night Linux]] :linux:
+*** [[https://latenightlinux.com/feed/extra][Late Night Linux Extras]] :linux:
+*** [[https://2.5admins.com/feed/podcast][2.5 Admins]] :sysadmin:linux:bsd:
+*** [[https://thenew.show/feed/podcast][The New Show]] :mustread:
+** [[https://ubuntupodcast.org/feed/podcast/][Ubuntu Podcast]] :linux:ubuntu:
+** [[http://feeds.99percentinvisible.org/99percentinvisible][99% Invisible]] :design:
+** Muppets :muppet:
+*** ToughPigs :toughpigs:
+**** [[https://anchor.fm/s/45450a34/podcast/rss][Movin Right Along]]
+:PROPERTIES:
+:ELFEED_TODO_ID: 1bb36f31-260b-4ddb-9102-eb20704aec69
+:END:
+**** [[https://anchor.fm/s/e83c6e44/podcast/rss][70 Years 70 Muppets]]
+**** [[https://anchor.fm/s/e2cf6100/podcast/rss][Fraggle Talk Classic]] :fraggle:
+**** [[https://anchor.fm/s/dac02bc/podcast/rss][Muppet Fan Podcast]]
+*** [[https://www.muppeturgy.com/episodes?format=rss][Muppeturgy]]
+*** [[https://feeds.buzzsprout.com/1234895.rss][Below the Frame]]
+*** [[https://www.kermitment.com/episodes?format=rss][Kermitment]]
+** [[https://feeds.simplecast.com/3NVmUWZO][The Bible Project]] :bible:mustread:
+** [[https://feed.podbean.com/christianityonthespectrum/feed.xml][Christianity On The Spectrum]] :christianity:autism:
+* News Feeds
+** [[https://news.ycombinator.com/rss][Hacker News]]
